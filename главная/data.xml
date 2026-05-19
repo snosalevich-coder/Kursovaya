@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <!-- ОБЪЕКТ 1 -->
+    <property category="apartment" delay="0.1s">
+        <badge>Эксклюзив</badge>
+        <image>img/photo-1512917774080-9991f1c4c750.avif</image>
+        <title>Пентхаус, ЖК «Минск-Мир»</title>
+        <price>$ 350 000</price>
+        <short_info>145 кв.м. | 4 комнаты</short_info>
+        <tech_specs>
+            <item>Год постройки: 2024</item>
+            <item>Этаж/Этажность: 25/25</item>
+            <item>Отопление: Центральное, теплые полы</item>
+            <item>Паркинг: 2 машиноместа (включены)</item>
+        </tech_specs>
+        <description>Уникальный видовой пентхаус со свободной планировкой. Выполнена предчистовая отделка (White Box). Изюминка объекта — выход на собственную открытую террасу с видом на город.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 2 -->
+    <property category="house" delay="0.2s">
+        <badge></badge>
+        <image>img/2.avif</image>
+        <title>Особняк в Дроздах</title>
+        <price>$ 1 200 000</price>
+        <short_info>450 кв.м. | Участок 15 соток</short_info>
+        <tech_specs>
+            <item>Материал стен: Керамический блок</item>
+            <item>Фасад: Клинкерный кирпич + дерево</item>
+            <item>Водоснабжение: Скважина (80 м)</item>
+            <item>Газ/Котел: Премиум котел Viessmann</item>
+        </tech_specs>
+        <description>Дом спроектирован ведущим архитектурным бюро Минска. На первом этаже гостиная с камином, кухня-столовая и СПА-зона с сауной.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 3 -->
+    <property category="apartment" delay="0.3s">
+        <badge class="hot">Срочно</badge>
+        <image>img/3.avif</image>
+        <title>Апартаменты, ЖК «Левада»</title>
+        <price>$ 210 000</price>
+        <short_info>85 кв.м. | 3 комнаты</short_info>
+        <tech_specs>
+            <item>Год постройки: 2022</item>
+            <item>Этаж: 4/7</item>
+            <item>Расположение: 1-я береговая линия</item>
+            <item>Отделка: Под ключ (Скандинавский стиль)</item>
+        </tech_specs>
+        <description>Интерьер выполнен в светлых тонах с использованием натурального дерева. Кухня объединена с гостиной. Двор без машин, круглосуточная охрана.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 4 -->
+    <property category="house" delay="0.4s">
+        <badge></badge>
+        <image>img/4.avif</image>
+        <title>Вилла с бассейном, Раубичи</title>
+        <price>$ 1 550 000</price>
+        <short_info>500 кв.м. | Участок 30 соток</short_info>
+        <tech_specs>
+            <item>Материал: Клееный брус / Монолит</item>
+            <item>Бассейн: Переливной 12х4м (подогрев)</item>
+            <item>Отопление: Тепловой насос + Газ</item>
+            <item>Энергия: Солнечные коллекторы</item>
+        </tech_specs>
+        <description>Внутри располагается полноценная СПА-зона с русской баней, хаммамом и бассейном. Огромный двусветный зал с камином высотой 6 метров.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 5 -->
+    <property category="apartment" delay="0.5s">
+        <badge>Новинка</badge>
+        <image>img/5.avif</image>
+        <title>Видовая квартира, ЖК «Депо»</title>
+        <price>$ 480 000</price>
+        <short_info>110 кв.м. | 3 комнаты</short_info>
+        <tech_specs>
+            <item>Расположение: Центр, Площадь Победы</item>
+            <item>Этаж: 5/6 (Клубный дом)</item>
+            <item>Потолки: 3.2 м</item>
+            <item>Фасад: Натуральный камень</item>
+        </tech_specs>
+        <description>Квартира с панорамными окнами в пол. Выполнен свежий ремонт с использованием мрамора, латуни и дубового паркета.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 6 -->
+    <property category="house" delay="0.6s">
+        <badge></badge>
+        <image>img/6.avif</image>
+        <title>Таунхаус, Валерьяново</title>
+        <price>$ 420 000</price>
+        <short_info>220 кв.м. | Участок 5 соток</short_info>
+        <tech_specs>
+            <item>Тип: Блокированный дом</item>
+            <item>Этажность: 2 этажа + мансарда</item>
+            <item>Отопление: Индивидуальное газовое</item>
+            <item>Гараж: Теплый на 2 авто</item>
+        </tech_specs>
+        <description>На 1 этаже: просторная гостиная с выходом на деревянную террасу, кухня и санузел. На 2 этаже: 3 спальни.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 7 -->
+    <property category="apartment" delay="0.1s">
+        <badge></badge>
+        <image>img/7.avif</image>
+        <title>Лофт с террасой, Пирс</title>
+        <price>$ 235 000</price>
+        <short_info>95 кв.м. | 2 комнаты</short_info>
+        <tech_specs>
+            <item>Расположение: Минское море</item>
+            <item>Этаж: 4/4 (Последний)</item>
+            <item>Стиль: Индустриальный лофт</item>
+            <item>Терраса: На крыше (40 кв.м.)</item>
+        </tech_specs>
+        <description>Настоящая кирпичная кладка, открытая бетонная проводка, биокамин. Из гостиной по винтовой лестнице можно подняться на собственную террасу на крыше.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 8 -->
+    <property category="house" delay="0.2s">
+        <badge>Эксклюзив</badge>
+        <image>img/8.avif</image>
+        <title>Вилла, Минское море</title>
+        <price>$ 2 500 000</price>
+        <short_info>650 кв.м. | Участок 25 соток</short_info>
+        <tech_specs>
+            <item>Локация: 1-я береговая линия</item>
+            <item>Стиль: Хай-тек</item>
+            <item>Бассейн: Инфинити</item>
+            <item>Пирс: Собственный причал</item>
+        </tech_specs>
+        <description>Самое престижное предложение на рынке. Огромный куб с плоской крышей и безрамным остеклением. 5 спален, тренажерный зал, винный погреб.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 9 -->
+    <property category="apartment" delay="0.3s">
+        <badge></badge>
+        <image>img/photo-1512917774080-9991f1c4c750.avif</image>
+        <title>Студия, ЖК «Променад»</title>
+        <price>$ 140 000</price>
+        <short_info>60 кв.м. | 1 комната</short_info>
+        <tech_specs>
+            <item>Район: Лебяжий</item>
+            <item>Этаж: 12/20</item>
+            <item>Стиль: Минимализм</item>
+            <item>Готовность: 100%</item>
+        </tech_specs>
+        <description>Идеальный вариант для инвестиций или жизни одного человека. Пространство грамотно зонировано стеклянными перегородками.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 10 -->
+    <property category="house" delay="0.4s">
+        <badge></badge>
+        <image>img/10.avif</image>
+        <title>Фахверк, Силичи</title>
+        <price>$ 650 000</price>
+        <short_info>220 кв.м. | Участок 20 соток</short_info>
+        <tech_specs>
+            <item>Архитектура: Фахверк</item>
+            <item>Остекление: Панорамное</item>
+            <item>Отопление: Тепловой насос</item>
+            <item>Электричество: Солнечная станция</item>
+        </tech_specs>
+        <description>Дом будущего. Построен по немецкой технологии фахверк: мощный каркас и огромные стеклопакеты во всю стену.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 11 -->
+    <property category="apartment" delay="0.5s">
+        <badge></badge>
+        <image>img/11.avif</image>
+        <title>Квартира у Троицкого</title>
+        <price>$ 750 000</price>
+        <short_info>160 кв.м. | 4 комнаты</short_info>
+        <tech_specs>
+            <item>Расположение: Исторический центр</item>
+            <item>Вид: Река Свислочь</item>
+            <item>Стиль: Классика</item>
+            <item>Мебель: Антикварная</item>
+        </tech_specs>
+        <description>Ремонт выполнен в классическом стиле с лепниной, позолотой и хрустальными люстрами. Главная спальня имеет свой выход в ванную комнату с окном и джакузи.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+
+    <!-- ОБЪЕКТ 12 -->
+    <property category="house" delay="0.6s">
+        <badge class="hot">Горячее</badge>
+        <image>img/12.avif</image>
+        <title>Барнхаус, Тарасово</title>
+        <price>$ 390 000</price>
+        <short_info>180 кв.м. | Участок 12 соток</short_info>
+        <tech_specs>
+            <item>Стиль: Barnhouse</item>
+            <item>Год постройки: 2023</item>
+            <item>Отопление: Электрокотел</item>
+            <item>Терраса: Лиственница</item>
+        </tech_specs>
+        <description>Суперсовременный дом без лишних коридоров. Сердце дома — кухня-гостиная со вторым светом (высота потолка 5.5 метров) и печью-камином.</description>
+        <plan_image>img/схема.jpg</plan_image>
+    </property>
+</catalog>

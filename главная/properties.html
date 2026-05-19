@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Объекты недвижимости | PrimusRealty</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Primus<span>Realty.</span></a>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="properties.html" class="active">Объекты</a></li>
+                    <li><a href="contact.html">Связь</a></li>
+                </ul>
+            </nav>
+            <button class="btn-primary" id="call-btn">Заказать звонок</button>
+        </div>
+    </header>
+
+    <section class="page-title hero-gradient">
+        <div class="container animate-up">
+            <h1>Эксклюзивные предложения</h1>
+            <p>Закрытый каталог элитной недвижимости (Минск и пригород)</p>
+        </div>
+    </section>
+
+    <section class="catalog">
+        <div class="container">
+
+            <div class="filter-controls animate-up" style="animation-delay: 0.1s;">
+                <button class="filter-btn active" data-filter="all">Все объекты</button>
+                <button class="filter-btn" data-filter="apartment">Квартиры и Пентхаусы</button>
+                <button class="filter-btn" data-filter="house">Загородные дома</button>
+            </div>
+
+            <div class="catalog-grid" id="catalog-grid"></div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 PrimusRealty. Курсовая работа.</p>
+            <p>Беларусь, г. Минск | Телефон: +375 (29) 123-45-67</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Оставьте номер</h2>
+            <p>Наш брокер свяжется с вами.</p>
+            <input type="text" placeholder="Ваш телефон" class="modal-input" />
+            <button class="btn-primary submit-action" style="width:100%">Жду звонка</button>
+        </div>
+    </div>
+
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="success-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                    <circle cx="26" cy="26" r="25" fill="none" stroke="#2ecc71" stroke-width="3" />
+                    <path fill="none" stroke="#2ecc71" stroke-width="4" stroke-linecap="round"
+                        d="M14 27l7.5 7.5L38 18" />
+                </svg>
+            </div>
+            <h2>Заявка отправлена!</h2>
+            <p>Наш элитный брокер свяжется с вами в течение 10 минут.</p>
+        </div>
+    </div>
+
+    <div class="modal" id="details-modal">
+        <div class="modal-content details-modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="detail-title">Название объекта</h2>
+            <p id="detail-price" class="prop-price"
+                style="font-size: 26px; margin-bottom: 20px; font-weight:bold; color: #c5a880;">Цена</p>
+
+            <div id="detail-text" style="text-align: left; margin-bottom: 20px;"></div>
+
+            <button class="btn-primary submit-action" style="width:100%">Оставить заявку на этот объект</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

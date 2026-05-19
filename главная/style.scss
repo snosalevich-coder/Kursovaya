@@ -1,0 +1,209 @@
+// === ПЕРЕМЕННЫЕ (Требование SCSS) ===
+$color-dark: #1a1a1a;
+$color-light: #f9f9f9;
+$color-gold: #c5a880;
+$color-text: #4a4a4a;
+
+$font-text: 'Montserrat', sans-serif;
+$font-title: 'Playfair Display', serif;
+
+// === БАЗОВЫЕ НАСТРОЙКИ ===
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $font-text;
+    color: $color-text;
+    background-color: $color-light;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+// === КНОПКИ ===
+.btn-primary, .btn-secondary {
+    padding: 12px 24px;
+    font-family: $font-text;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: $color-gold;
+    color: #fff;
+    
+    &:hover { // Вложенность SCSS
+        background-color: darken($color-gold, 10%);
+    }
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 1px solid $color-gold;
+    color: $color-gold;
+    text-decoration: none;
+    display: inline-block;
+
+    &:hover {
+        background-color: $color-gold;
+        color: #fff;
+    }
+}
+
+// === ШАПКА ===
+.header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+
+    .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-family: $font-title;
+        font-size: 28px;
+        color: $color-dark;
+        text-decoration: none;
+
+        span {
+            color: $color-gold;
+        }
+    }
+
+    .main-nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+
+        a {
+            text-decoration: none;
+            color: $color-dark;
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            
+            &:hover, &.active {
+                color: $color-gold;
+            }
+        }
+    }
+}
+
+// === ГЛАВНЫЙ ЭКРАН ===
+.hero {
+    background-color: $color-dark;
+    color: #fff;
+    padding: 150px 0;
+    text-align: center;
+    // Сюда можно добавить картинку фоном:
+    // background-image: url('../img/hero-bg.jpg');
+    // background-size: cover;
+
+    h1 {
+        font-family: $font-title;
+        font-size: 54px;
+        margin-bottom: 20px;
+        color: $color-gold;
+    }
+
+    p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: 0 auto 40px auto;
+    }
+}
+
+// === ПРЕИМУЩЕСТВА ===
+.benefits {
+    padding: 80px 0;
+
+    .benefits-grid {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .benefit-card {
+        background: #fff;
+        padding: 40px;
+        text-align: center;
+        flex: 1;
+        border-top: 3px solid $color-gold;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+        h3 {
+            font-family: $font-title;
+            font-size: 24px;
+            color: $color-dark;
+            margin-bottom: 15px;
+        }
+    }
+}
+
+// === ПОДВАЛ ===
+.footer {
+    background-color: $color-dark;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    
+    .footer-inner {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+// === МОДАЛЬНОЕ ОКНО (для JS) ===
+.modal {
+    display: none; // Скрыто по умолчанию
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+
+    &.show { // Класс для отображения через JS
+        display: flex;
+    }
+
+    .modal-content {
+        background: #fff;
+        padding: 40px;
+        width: 400px;
+        position: relative;
+        text-align: center;
+
+        h2 { font-family: $font-title; margin-bottom: 10px; color: $color-dark;}
+        p { margin-bottom: 20px; font-size: 14px; }
+        
+        .modal-input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px; right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: $color-text;
+        }
+    }
+}
